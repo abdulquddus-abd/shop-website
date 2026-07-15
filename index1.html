@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AQ ELECTRICALS | Electrical Repair Services</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f7f7f7;
+color:#222;
+}
+
+header{
+background:#111;
+color:white;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+nav{
+width:90%;
+margin:auto;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+color:#FFD700;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:30px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:500;
+}
+
+.hero{
+
+height:90vh;
+background:
+linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+url("shop.jpg");
+
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+padding:20px;
+}
+
+.hero h1{
+font-size:55px;
+}
+
+.hero p{
+font-size:22px;
+margin:20px 0;
+}
+
+.btn{
+display:inline-block;
+padding:15px 40px;
+background:#FFD700;
+color:#111;
+text-decoration:none;
+border-radius:30px;
+font-weight:bold;
+}
+
+section{
+padding:70px 10%;
+}
+
+.title{
+text-align:center;
+font-size:40px;
+margin-bottom:40px;
+color:#111;
+}
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+align-items:center;
+}
+
+.about img{
+width:100%;
+border-radius:10px;
+}
+
+.services{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+
+}
+
+.card{
+
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,.15);
+transition:.4s;
+
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card h3{
+color:#ff9800;
+margin-bottom:10px;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+height:220px;
+object-fit:cover;
+border-radius:10px;
+}
+
+.contact{
+background:#111;
+color:white;
+border-radius:10px;
+padding:50px;
+}
+
+.contact h2{
+margin-bottom:20px;
+}
+
+.contact p{
+margin:12px 0;
+font-size:18px;
+}
+
+footer{
+background:#000;
+color:white;
+text-align:center;
+padding:25px;
+margin-top:50px;
+}
+
+@media(max-width:900px){
+
+.about{
+grid-template-columns:1fr;
+}
+
+.hero h1{
+font-size:40px;
+}
+
+nav{
+flex-direction:column;
+}
+
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+
+<nav>
+
+<div class="logo">AQ ELECTRICALS</div>
+
+<ul>
+
+<li><a href="#">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div>
+
+<h1>AQ ELECTRICALS</h1>
+
+<p>Professional Electrical Repair & House Wiring Services</p>
+
+<a href="tel:9456020661" class="btn">Call Now</a>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h2 class="title">About Us</h2>
+
+<div class="about">
+
+<img src="shop.png">
+
+<div>
+
+<h2>Welcome to AQ ELECTRICALS</h2>
+
+<br>
+
+<p>
+
+AQ ELECTRICALS is a trusted electrical repair shop located in Agra.
+
+Owned by <b>Abdul Quaiyum Baig</b>, we provide reliable repair and installation services for all types of electrical appliances and complete residential & commercial wiring solutions.
+
+We are committed to quality workmanship, affordable pricing, and customer satisfaction.
+
+</p>
+
+<br>
+
+<h3>Owner</h3>
+
+<p><b>Abdul Quaiyum Baig</b></p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="services">
+
+<h2 class="title">Our Services</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>⚡ House Wiring</h3>
+<p>Complete Home, Office & Commercial Wiring.</p>
+</div>
+
+<div class="card">
+<h3>💡 Site Wiring</h3>
+<p>New Construction Electrical Installation.</p>
+</div>
+
+<div class="card">
+<h3>🌀 Fan Repair</h3>
+<p>Ceiling Fan, Exhaust Fan & Table Fan Repair.</p>
+</div>
+
+<div class="card">
+<h3>❄ Cooler Repair</h3>
+<p>All Desert & Personal Cooler Repairs.</p>
+</div>
+
+<div class="card">
+<h3>🔥 Geyser Repair</h3>
+<p>Water Heater Installation & Repair.</p>
+</div>
+
+<div class="card">
+<h3>🧺 Washing Machine</h3>
+<p>Semi & Fully Automatic Repair.</p>
+</div>
+
+<div class="card">
+<h3>⚙ Water Pump</h3>
+<p>Motor Pump Installation & Servicing.</p>
+</div>
+
+<div class="card">
+<h3>🔧 Mixer Grinder</h3>
+<p>Motor & Electrical Repair.</p>
+</div>
+
+<div class="card">
+<h3>🛠 Motor Rewinding</h3>
+<p>All Types of Electric Motor Rewinding.</p>
+</div>
+
+<div class="card">
+<h3>⚡ All Electrical Appliances</h3>
+<p>Repairing of Almost Every Electrical Appliance.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="gallery">
+
+<h2 class="title">Our Work</h2>
+
+<div class="gallery">
+
+<img src="images (2).jfif" alt="Shop">
+
+<img src="images (3).jfif">
+
+<img src="images (4).jfif">
+
+<img src="images (5).jfif">
+
+<img src="images (6).jfif">
+<img src="images (7).jfif">
+<img src="images (8).jfif">
+</div>
+
+</section>
+
+<section id="contact">
+
+<div class="contact">
+
+<h2>Contact Information</h2>
+
+<p><b>Owner:</b> Abdul Quaiyum Baig</p>
+
+<p><b>Phone:</b> +91 9456020661</p>
+
+<p><b>Email:</b> abdulquayum456@gmail.com</p>
+
+<p><b>Address:</b><br>
+
+AQ ELECTRICALS<br>
+
+Naseerabad Colony,<br>
+
+Mau Road, Khandari,<br>
+
+Agra, Uttar Pradesh<br>
+
+Near Masjid
+
+</p>
+
+</div>
+
+</section>
+
+<footer>
+
+</footer>
+
+</body>
+</html>
